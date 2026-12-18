@@ -155,6 +155,7 @@ packages:
         - "hugo"
         - "talosctl"
       casks:
+        - "bambu-studio"
         - "defold"
         - "discord"
         - "flutter"
@@ -162,7 +163,6 @@ packages:
         - "musescore"
         - "nvidia-geforce-now"
         - "obs"
-        - "prusaslicer"
         - "racket"
         - "retrobatch"
         - "saleae-logic"
